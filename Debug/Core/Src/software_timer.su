@@ -1,0 +1,4 @@
+../Core/Src/software_timer.c:5:6:setTimer	16	static
+../Core/Src/software_timer.c:11:6:timerRun	16	static
+../Core/Src/software_timer.c:26:5:isFlag	16	static
+../Core/Src/software_timer.c:35:5:msToTick	16	static
